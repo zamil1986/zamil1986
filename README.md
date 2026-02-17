@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hey There 👋
+I'm Muhammad Zamil 
 
-<!--
-**zamil1986/zamil1986** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | Future Back-end Developer | Future AI Engineer | Indonesia  
 
-Here are some ideas to get you started:
+I build AI-powered web applications using modern fullstack technologies.  
+Currently focused on mastering backend systems, machine learning fundamentals, and NLP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+JavaScript • Python • Node.js • Express
+
+## 🎯 Current Mission
+- Become an AI Specialist  
+- Build scalable AI web systems  
+- Compete in AI Hackathons  
+- Work globally  
+
+## 📈 Learning Journey
+Deep diving into:
+- Data Structures & Algorithms  
+- Backend Architecture  
+- Machine Learning & NLP  
+
+> “Consistency beats talent.”
+
+---
