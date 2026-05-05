@@ -12,7 +12,6 @@ JavaScript • Python • Node.js • Express
 ## 🎯 Current Mission
 - Become an AI Specialist  
 - Build scalable AI web systems  
-- Compete in AI Hackathons  
 - Work globally  
 
 ## 📈 Learning Journey
