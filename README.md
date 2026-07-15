@@ -1,10 +1,9 @@
 ## Hey There 👋
 I'm Muhammad Zamil 
 
-Computer Science Student | Future Back-end Developer | Future AI Engineer | Indonesia  
+Computer Science Student | Future Back-end Developer | Future AI Engineer 
 
-I build AI-powered web applications using modern fullstack technologies.  
-Currently focused on mastering backend systems, machine learning fundamentals, and NLP.
+Currently focused on mastering backend systems, machine learning fundamentals, and NLP
 
 ## 🛠 Tech Stack
 JavaScript • Python • Node.js • Express
