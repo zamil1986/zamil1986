@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Muhammad Zamil 👋
+# Hi, I'm Muhammad Zamil 
 
 ### Computer Science Student · Backend Developer in Progress · Exploring AI/ML
 
@@ -12,11 +12,11 @@ I build backend projects to learn how reliable software is designed—from REST 
 
 ## About Me
 
-- 🎓 Computer Science student based in Indonesia
-- 🔧 Currently focused on backend development with TypeScript, Express, Prisma, and MySQL
-- 🧠 Strengthening my foundations in data structures, algorithms, and software architecture
-- 🤖 Exploring machine learning, artificial intelligence, and natural language processing
-- 🌍 Working toward building reliable products and contributing to global engineering teams
+- Computer Science student based in Indonesia
+- Currently focused on backend development with TypeScript, Express, Prisma, and MySQL
+- Strengthening my foundations in data structures, algorithms, and software architecture
+- Exploring machine learning, artificial intelligence, and natural language processing
+- Working toward building reliable products and contributing to global engineering teams
 
 ## Tech Stack
 
