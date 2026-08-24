@@ -4,7 +4,7 @@
 
 ### Computer Science Student · Backend Developer in Progress · Exploring AI/ML
 
-I build backend projects to learn how reliable software is designed—from REST APIs and databases to clean architecture and validation.
+I build backend projects to learn how reliable software is designed from REST APIs and databases to clean architecture and validation.
 
 [![GitHub](https://img.shields.io/badge/GitHub-zamil1986-181717?style=flat-square&logo=github)](https://github.com/zamil1986)
 
