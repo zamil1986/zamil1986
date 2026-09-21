@@ -2,7 +2,7 @@
 
 # Hi, I'm Muhammad Zamil 
 
-### Computer Science Student · Backend Developer in Progress · Exploring AI/ML
+### Computer Science Student · Backend Developer · Exploring AI/ML
 
 I build backend projects to learn how reliable software is designed from REST APIs and databases to clean architecture and validation.
 
